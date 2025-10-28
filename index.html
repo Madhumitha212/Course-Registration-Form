@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <style>
+      * {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form action="response.html">
+      <fieldset style="width: 400px">
+        <legend style="color: blueviolet">Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="firstname">First Name</label></td>
+            <!-- try attributes -->
+            <td>
+              <input
+                type="text"
+                name="fname"
+                placeholder="Ex:Madhu"
+                maxlength="25"
+                minlength="2"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="surname">SurName</label></td>
+            <td><input type="text" placeholder="R" required name="sname" /></td>
+          </tr>
+          <tr>
+            <td><label for="mobnum">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                placeholder="Ex:993-354-8976"
+                required
+                name="mobnum"
+              /><br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email</label></td>
+            <td>
+              <input
+                type="email"
+                placeholder="Ex:madhu@gmail.com"
+                required
+                name="email"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="password">Password</label></td>
+            <td>
+              <input
+                name="password"
+                type="password"
+                placeholder="Include atleast 1 uc,1 nu"
+                required
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="cpassword">Confirm Password</label></td>
+            <td>
+              <input type="password" placeholder="min 5 characters" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input name="dob" type="date" /></td>
+          </tr>
+
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" value="Male" />
+              <label>Male</label>
+
+              <input type="radio" name="gender" value="Female" />
+              <label>Female</label>
+
+              <input type="radio" name="gender" value="Others" />
+              <label>Others</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="country">Select Country</label></td>
+            <td>
+              <select>
+                <option>--Select Country--</option>
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="">Upload picture</label></td>
+            <td><input type="file" name="picture" multiple /></td>
+          </tr>
+        </table>
+        <input type="reset" />
+      </fieldset>
+
+      <fieldset style="width: 400px">
+        <legend style="color: blueviolet">Course Details</legend>
+        <table>
+          <tr>
+            <td>Select Course</td>
+          </tr>
+          <tr>
+            <td>
+              <select name="course">
+                <option value="Python full stack">Python Full Stack</option>
+                <option value="Java Full Stack">Java Full Stack</option>
+                <option value="Mern Stack">Mern Stack</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="Dmode">Delivery Mode</label>
+              <input type="radio" name="mode" />
+              <label for="Online">Online Mode</label>
+              <input type="radio" name="mode" />
+              <label for="Offline">Offline mode</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="comments">Comments</label></td>
+          </tr>
+          <tr>
+            <td>
+              <textarea
+                style="resize: none"
+                rows="3"
+                cols="40"
+                name="feedback"
+                id=""
+              ></textarea>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <input type="submit" />
+      </fieldset>
+    </form>
+  </body>
+</html>
